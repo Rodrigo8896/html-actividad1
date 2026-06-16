@@ -28,5 +28,20 @@ p{
 
 .contenido-principal {
     display: flex;
-    
+    padding: 0 4rem;
+}
+
+.menu {
+    border: solid;
+    width: 20rem;
+}
+
+.menu h3 {
+    margin: 0;
+    padding: 1rem 1.5rem;
+    border-bottom: solid;
+}
+
+.menu ol li {
+   margin-top: 1rem; 
 }
