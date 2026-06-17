@@ -45,3 +45,30 @@ p{
 .menu ol li {
    margin-top: 1rem; 
 }
+
+h2 {
+    background-color: #ffc500;
+    margin: 1;
+    padding: 0.6rem;
+    text-align: center;
+
+}
+
+.card-img {
+    padding-top: 0.6rem;
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.card-img img{
+    flex-basis: 60%;
+}
+
+.card {
+    border: solid;
+    border-width: 0.1rem;
+    background-color: #f4f3f4;
+    padding: 0.5rem;
+    
+}
